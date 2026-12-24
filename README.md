@@ -13,7 +13,7 @@
 <!-- Social Badges -->
 [![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://puneeth-portfolio-gamma.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/achutha-puneeth-770a24343/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Puneeth_079/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/Puneeth079/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:puneeth.achutha@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Puneeth1079)
 
@@ -278,13 +278,13 @@ Full-stack task management application containerized with Docker. Demonstrates e
 
 <div align="center">
 
-[![LeetCode Stats](https://leetcard.jacoblin.cool/Puneeth_079?theme=dark&font=Fira%20Code&ext=heatmap)](https://leetcode.com/u/Puneeth_079/)
+[![LeetCode Stats](https://leetcard.jacoblin.cool/Puneeth_079?theme=dark&font=Fira%20Code&ext=heatmap)](https://leetcode.com/u/Puneeth079/)
 
 </div>
 
 | Platform | Username | Focus |
 |---|---|---|
-| ![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black) | [Puneeth_079](https://leetcode.com/u/Puneeth_079/) | DSA, Algorithms |
+| ![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black) | [Puneeth079](https://leetcode.com/u/Puneeth079/) | DSA, Algorithms |
 | ![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=flat-square&logo=codechef&logoColor=white) | [klu_2300031079](https://www.codechef.com/users/klu_2300031079) | Competitive Programming |
 | ![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=flat-square&logo=codeforces&logoColor=white) | [klu2300031079](https://codeforces.com/profile/klu2300031079) | Competitive Programming |
 | ![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=flat-square&logo=hackerrank&logoColor=white) | [klu2300031079](https://www.hackerrank.com/klu2300031079) | Problem Solving |
@@ -360,7 +360,7 @@ Full-stack task management application containerized with Docker. Demonstrates e
 |---|---|
 | 🌐 Portfolio | [puneeth-portfolio-gamma.vercel.app](https://puneeth-portfolio-gamma.vercel.app/) |
 | 💼 LinkedIn | [achutha-puneeth-770a24343](https://www.linkedin.com/in/achutha-puneeth-770a24343/) |
-| 💻 LeetCode | [Puneeth_079](https://leetcode.com/u/Puneeth_079/) |
+| 💻 LeetCode | [Puneeth_079](https://leetcode.com/u/Puneeth079/) |
 | 📧 Email | [puneeth.achutha@gmail.com](mailto:puneeth.achutha@gmail.com) |
 | 🐙 GitHub | [Puneeth1079](https://github.com/Puneeth1079) |
 
